@@ -207,6 +207,7 @@ a {
   align-items: center;
   overflow: hidden;
 
+  background-color: #faf4e5;
   background-image:
     linear-gradient(
       90deg,
@@ -215,7 +216,7 @@ a {
       rgba(250, 244, 229, 0.48) 55%,
       rgba(250, 244, 229, 0.08) 78%
     ),
-    url("images/hero-sunrise.png");
+    url("images/hero-rockies-dawn.webp");
 
   background-position: center;
   background-size: cover;
@@ -609,6 +610,14 @@ a {
 
   .hero {
     min-height: auto;
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(250, 244, 229, 0.94) 0%,
+        rgba(250, 244, 229, 0.84) 56%,
+        rgba(250, 244, 229, 0.71) 100%
+      ),
+      url("images/hero-rockies-dawn-mobile.webp");
   }
 
   .hero-content {
