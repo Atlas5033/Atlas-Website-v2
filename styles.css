@@ -1876,11 +1876,59 @@ grid-template-columns:1fr;
 .about-values .services-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .about-workplace { max-width: 760px; margin: 2.5rem auto 0; color: var(--muted-text); line-height: 1.75; }
 @media (max-width: 900px) { .about-values .services-grid { grid-template-columns: 1fr; } }
-.about-page .provider-grid { padding-bottom: 0; }
 @media (max-width: 800px) { .home-provider .provider-grid { grid-template-columns: 1fr; } .home-provider .provider-photo { max-width: 300px; margin-inline: auto; } }
 
+/* Keep the credentials together when the heading wraps. */
+.founder-credentials { display: inline-block; }
+
+/* Use the same portrait framing on both pages. */
+.provider-photo .founder-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 98%;
+  border-radius: 12px;
+  filter: brightness(1.055) contrast(.95) saturate(.96);
+}
+.about-page .founder-with-yoshi { filter: saturate(.93); }
+.about-page .mobile-consultation { display: none; }
+@media (max-width: 700px) {
+  .about-page .mobile-consultation { display: inline-flex; margin-top: 1.5rem; }
+}
+
 /* Founder biography */
-.about-page .provider-copy { max-width: 68ch; }
+.about-page .provider-grid {
+  grid-template-areas: none;
+  grid-template-columns: minmax(0, 39fr) minmax(0, 61fr);
+  gap: 2.5rem clamp(2rem, 5vw, 4rem);
+  max-width: 1080px;
+  padding-bottom: 0;
+}
+.about-page .provider-heading,
+.about-page .founder-actions {
+  grid-area: auto / 1 / auto / -1;
+}
+.about-page .provider-photo {
+  grid-area: auto;
+  margin: 0;
+  align-self: center;
+}
+.about-page .provider-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+.about-page .founder-bio { align-self: center; }
+.about-page .founder-bio p:last-child { margin-bottom: 0; }
+.about-page .founder-actions { margin-top: 0; text-align: center; }
+.about-page .founder-actions p { max-width: 68ch; margin: 0 auto; }
+.about-page .founder-buttons { justify-content: center; }
+@media (max-width: 800px) {
+  .about-page .provider-grid { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; max-width: 68ch; }
+  .about-page .provider-photo { max-width: 420px; margin-inline: auto; }
+}
 .founder-role { margin: .75rem 0 0; color: var(--muted-text); }
 .founder-bio p { margin: 0 0 1.5rem; color: var(--muted-text); font-size: 1rem; line-height: 1.8; }
 .founder-actions { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
