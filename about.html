@@ -24,6 +24,10 @@
     .about-page .founder-welcome video { display: block; width: 100%; height: auto; aspect-ratio: 16/9; background: #20313b; border-radius: 12px; }
     .about-page .founder-welcome figcaption { color: var(--muted-text); font-size: .875rem; text-align: center; margin-top: .65rem; }
     @media (max-width: 800px) { .about-page .founder-welcome { margin-top: -.5rem; } }
+    .about-page .founder-welcome a { display: inline-flex; align-items: center; min-height: 44px; margin-inline: .5rem; color: var(--green-dark); font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
+    .founder-transcript summary { width: fit-content; margin: auto; padding: 11px .5rem; min-height: 44px; cursor: pointer; color: var(--green-dark); font-weight: 700; }
+    .founder-transcript summary:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+    .founder-transcript p { text-align: left; color: var(--text); font-size: 1rem; margin: .6rem 0 0; }
   </style>
 </head>
 <body class="about-page">
@@ -56,11 +60,23 @@
 
       <figure class="founder-welcome">
         <video controls playsinline preload="none" width="1280" height="720" poster="/media/aaron-welcome.jpg" aria-label="A brief welcome from Aaron Jones, founder of Atlas Recovery">
-          <source src="/media/aaron-welcome.mp4" type="video/mp4">
+          <source src="/media/aaron-welcome.mp4?v=90c7e694db2d" type="video/mp4">
           <track kind="captions" src="/media/aaron-welcome.en.vtt" srclang="en" label="English">
           <p>Your browser does not support embedded video.</p>
         </video>
-        <figcaption>A brief welcome from Aaron</figcaption>
+        <figcaption>A brief welcome from Aaron
+          <a href="/media/aaron-welcome.mp4?v=90c7e694db2d">Open video directly</a>
+          <details class="founder-transcript">
+            <summary>Read transcript</summary>
+            <p>Hi, I’m Aaron,
+psychiatric nurse practitioner,
+founder of Atlas Recovery.</p>
+            <p>You don’t have to have everything
+figured out before we talk.</p>
+            <p>I’m happy to meet you where you are,
+and I look forward to connecting.</p>
+          </details>
+        </figcaption>
       </figure>
 
       <div class="provider-photo">
