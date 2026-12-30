@@ -28,6 +28,16 @@
     .founder-transcript summary { width: fit-content; margin: auto; padding: 11px .5rem; min-height: 44px; cursor: pointer; color: var(--green-dark); font-weight: 700; }
     .founder-transcript summary:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
     .founder-transcript p { text-align: left; color: var(--text); font-size: 1rem; margin: .6rem 0 0; }
+    .founder-welcome figcaption a img { display: none; }
+    @media (pointer: coarse), (hover: none) {
+      .about-page .founder-welcome video { display: none; }
+      .founder-welcome figcaption { display: flex; flex-direction: column; align-items: center; }
+      .about-page .founder-welcome figcaption a { order: -1; position: relative; display: block; width: 100%; margin: 0 0 .65rem; border-radius: 12px; }
+      .founder-welcome figcaption a:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+      .founder-welcome figcaption a img { display: block; width: 100%; height: auto; border-radius: inherit; }
+      .founder-welcome figcaption a span { position: absolute; bottom: 7%; left: 50%; transform: translateX(-50%); background: #102b40; color: white; padding: .6rem .95rem; border-radius: 2rem; white-space: nowrap; }
+      .founder-welcome figcaption a span::before { content: ""; display: inline-block; border: .42em solid transparent; border-left: .7em solid currentColor; }
+    }
   </style>
 </head>
 <body class="about-page">
@@ -65,7 +75,7 @@
           <p>Your browser does not support embedded video.</p>
         </video>
         <figcaption>A brief welcome from Aaron
-          <a href="/media/aaron-welcome.mp4?v=90c7e694db2d">Open video directly</a>
+          <a href="/media/aaron-welcome.mp4?v=90c7e694db2d"><img src="/media/aaron-welcome.jpg" width="1280" height="720" alt=""><span>Open video directly</span></a>
           <details class="founder-transcript">
             <summary>Read transcript</summary>
             <p>Hi, I’m Aaron,
