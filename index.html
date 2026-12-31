@@ -17,6 +17,27 @@
 
   <link rel="stylesheet" href="styles.css?v=insurance-38d4dea677">
 
+  <style>
+    @media (min-width: 1101px) {
+      .header-inner { gap: 22px; }
+      .main-navigation { gap: 18px; }
+    }
+    .booking-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+    .booking-actions .button { text-align: center; }
+    .hero .booking-actions { justify-content: flex-start; margin-top: 16px; }
+    .hero .visit-info { margin: 20px 0 0; color: var(--navy-dark); }
+    .hero .booking-help { display: flex; flex-wrap: wrap; gap: 6px 24px; margin: 14px 0 0; }
+    .hero .booking-help a, .hero .visit-info a { color: var(--navy-dark); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+    .education-cta .booking-actions { flex-direction: column; flex-shrink: 0; }
+    @media (max-width: 700px) {
+      .booking-actions, .booking-actions .button { width: 100%; }
+      .booking-actions .button { padding-inline: 12px; }
+      .hero .booking-help { flex-direction: column; }
+      .hero .visit-info a { display: inline-block; }
+      .hero .hero-content { padding-top: 40px; }
+    }
+  </style>
+
   <link rel="icon" type="image/png" href="favicon.png">
 
   <meta property="og:title" content="Atlas Recovery | Telehealth Addiction Medicine in Colorado">
@@ -102,14 +123,7 @@
 </a>
       </nav>
 
-      <a
-  class="button button-header"
-  href="https://AtlasRecovery.intakeq.com/booking"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  Request a Free Consultation
-</a>
+      <a class="button button-header" href="https://AtlasRecovery.intakeq.com/booking?serviceId=e17a08c9-95aa-4bc2-9373-fbca9b3f59e3" target="_blank" rel="noopener noreferrer">Schedule Your First Appointment</a>
 
     </div>
   </header>
@@ -132,24 +146,17 @@
             Work with a clinician who takes the time to know you and builds a treatment plan with you.
           </p>
 
-          <div class="hero-buttons">
-            <a
-  class="button button-primary"
-  href="https://AtlasRecovery.intakeq.com/booking"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  Request a Free Consultation
-</a>
+          <p class="visit-info">Your first video visit lasts 60 minutes. Self-pay is $200. <a href="#insurance">See insurance options</a></p>
 
-            <a class="button button-secondary" href="tel:+17202488480">Call 720-248-8480</a>
-
-            <a class="button button-secondary" href="#services">
-              Learn About Treatment
-            </a>
+          <div class="hero-buttons booking-actions">
+            <a class="button button-primary" href="https://AtlasRecovery.intakeq.com/booking?serviceId=e17a08c9-95aa-4bc2-9373-fbca9b3f59e3" target="_blank" rel="noopener noreferrer">Schedule Your First Appointment</a>
+            <a class="button button-secondary" href="https://AtlasRecovery.intakeq.com/booking?serviceId=4e55647b-4bb7-4a17-b228-31bfc0b0f726" target="_blank" rel="noopener noreferrer">Request a Free 15-Minute Consultation</a>
           </div>
 
-          <p>Start with a 15-minute phone call.</p>
+          <p class="booking-help">
+            <span>Can’t find a time? <a href="tel:+17202488480">Call 720-248-8480</a></span>
+            <a href="#services">Learn About Treatment</a>
+          </p>
 
           <div class="trust-list" aria-label="Practice highlights">
 
@@ -201,7 +208,7 @@
 <section class="journey-section" id="what-to-expect"><div class="container">
   <div class="section-heading"><p class="section-eyebrow">What to expect</p><h2>A clear path forward.</h2></div>
   <div class="journey-grid">
-    <article class="journey-card"><div class="journey-number">1</div><h3>Start the Conversation</h3><p>Start with a free 15-minute phone consultation to discuss your needs and fit before scheduling your first appointment.</p></article>
+    <article class="journey-card"><div class="journey-number">1</div><h3>Choose How to Start</h3><p>Book your first video visit directly. If you have questions, you can start with a free 15-minute phone call instead.</p></article>
     <article class="journey-card"><div class="journey-number">2</div><h3>Meet by Video</h3><p>We review your health history, concerns, and recovery goals in your first clinical appointment.</p></article>
     <article class="journey-card"><div class="journey-number">3</div><h3>Build Your Plan</h3><p>If treatment is appropriate, we make a plan together around evidence-based care, your preferences, and your goals.</p></article>
     <article class="journey-card"><div class="journey-number">4</div><h3>Continue Your Care</h3><p>Follow-ups review how treatment is working and adjust the plan as your needs change.</p></article>
@@ -279,7 +286,7 @@
           <div class="pricing-item">
             <div>
               <h4>Free 15-minute phone consultation</h4>
-              <p>First step to discuss your needs and fit before scheduling a treatment appointment.</p>
+              <p>An optional call to ask questions and see if Atlas is a good fit.</p>
             </div>
 
             <span class="pricing-amount">Free</span>
@@ -311,19 +318,11 @@
     </div>
 
     <div class="insurance-cta">
-      <p>
-        Start with a free 15-minute phone consultation. We’ll discuss your needs and
-        help clarify the next step before scheduling your first treatment visit.
-      </p>
-
-      <a
-  class="button button-primary"
-  href="https://AtlasRecovery.intakeq.com/booking"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  Request a Free Consultation
-</a>
+      <p>Book your first video visit directly or request a free phone call if you have questions.</p>
+      <div class="booking-actions">
+        <a class="button button-primary" href="https://AtlasRecovery.intakeq.com/booking?serviceId=e17a08c9-95aa-4bc2-9373-fbca9b3f59e3" target="_blank" rel="noopener noreferrer">Schedule Your First Appointment</a>
+        <a class="button button-secondary" href="https://AtlasRecovery.intakeq.com/booking?serviceId=4e55647b-4bb7-4a17-b228-31bfc0b0f726" target="_blank" rel="noopener noreferrer">Request a Free 15-Minute Consultation</a>
+      </div>
     </div>
 
     <p class="coverage-disclaimer">
@@ -354,7 +353,7 @@
     </p>
 
     <div class="faq-list">
-      <details class="faq-item"><summary>How do I start if I’m not sure treatment is right for me?</summary><p>Start with a free 15-minute phone consultation. No referral is needed. We’ll discuss your concerns and see whether Atlas is a good fit before scheduling your first clinical appointment.</p></details>
+      <details class="faq-item"><summary>How do I start if I’m not sure treatment is right for me?</summary><p>You can request a free 15-minute phone consultation to discuss your concerns and see whether Atlas is a good fit. If you’re ready, you can book your first video visit directly. No referral is needed.</p></details>
       <details class="faq-item"><summary>Do you prescribe Suboxone® (buprenorphine)?</summary><p>Yes. Medication for opioid use disorder is available following an individualized clinical evaluation.</p></details>
       <details class="faq-item"><summary>Do you accept insurance?</summary><p>Yes. We accept select Colorado plans, with coverage varying by plan and network. <a href="#insurance">View accepted insurance plans and self-pay pricing.</a></p></details>
       <details class="faq-item"><summary>How soon will I hear from you?</summary><p>We aim to contact you within one business day, often the same day, to discuss next steps and appointment availability.</p></details>
@@ -365,7 +364,19 @@
 </section>
 
 
-<section class="education-cta"><div class="container education-cta-inner"><div><p class="section-eyebrow">Take the next step</p><h2>Start with a conversation.</h2><p>A free 15-minute phone consultation gives us time to learn about your needs and discuss fit before scheduling your first clinical appointment.</p></div><a class="button button-primary" href="https://AtlasRecovery.intakeq.com/booking" target="_blank" rel="noopener noreferrer">Request a Free Consultation</a></div></section>
+<section class="education-cta">
+  <div class="container education-cta-inner">
+    <div>
+      <p class="section-eyebrow">Take the next step</p>
+      <h2>Ready to get started?</h2>
+      <p>Schedule a 60-minute video visit or talk with us first. The free phone consultation is optional.</p>
+    </div>
+    <div class="booking-actions">
+      <a class="button button-primary" href="https://AtlasRecovery.intakeq.com/booking?serviceId=e17a08c9-95aa-4bc2-9373-fbca9b3f59e3" target="_blank" rel="noopener noreferrer">Schedule Your First Appointment</a>
+      <a class="button button-secondary" href="https://AtlasRecovery.intakeq.com/booking?serviceId=4e55647b-4bb7-4a17-b228-31bfc0b0f726" target="_blank" rel="noopener noreferrer">Request a Free 15-Minute Consultation</a>
+    </div>
+  </div>
+</section>
 <section class="home-referral" id="professionals"><div class="container"><p class="section-eyebrow">For professionals</p><h2>Refer a patient to Atlas.</h2><p>Explore appropriate referrals, clinical fit, and how we coordinate care with referring providers.</p><a class="home-detail-link" href="/professionals.html">For referring professionals <span aria-hidden="true">→</span></a></div></section>
 
 </main>
