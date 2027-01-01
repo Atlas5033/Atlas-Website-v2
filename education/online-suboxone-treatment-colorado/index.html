@@ -97,7 +97,7 @@
   </style>
 </head>
 <body class="article-page">
-  <header class="site-header"><div class="container header-inner"><a class="logo-link" href="/" aria-label="Atlas Recovery home"><img class="site-logo" src="/images/atlas.logo2.png" alt="Atlas Recovery"></a><button class="mobile-menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span><span></span></button><nav class="main-navigation" aria-label="Main navigation"><a href="/services.html">Services</a><a href="/#what-to-expect">What to Expect</a><a href="/about.html">About Atlas</a><a href="/education/" aria-current="page">Education</a><a href="/professionals.html">For Professionals</a><a href="/#faq">FAQ</a><a href="https://intakeq.com/new/bsf8av" target="_blank" rel="noopener noreferrer">Contact</a></nav><a class="button button-header" href="https://AtlasRecovery.intakeq.com/booking?serviceId=e17a08c9-95aa-4bc2-9373-fbca9b3f59e3" target="_blank" rel="noopener noreferrer">Schedule Your First Visit</a></div></header>
+  <header class="site-header"><div class="container header-inner"><a class="logo-link" href="/" aria-label="Atlas Recovery home"><img class="site-logo" src="/images/atlas.logo2.png" alt="Atlas Recovery"></a><button class="mobile-menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span><span></span></button><nav id="main-navigation" class="main-navigation" aria-label="Main navigation"><a href="/services.html">Services</a><a href="/#what-to-expect">What to Expect</a><a href="/about.html">About Atlas</a><a href="/education/" aria-current="page">Education</a><a href="/professionals.html">For Professionals</a><a href="/#faq">FAQ</a><a href="https://intakeq.com/new/bsf8av" target="_blank" rel="noopener noreferrer">Contact</a></nav><a class="button button-header" href="https://AtlasRecovery.intakeq.com/booking?serviceId=e17a08c9-95aa-4bc2-9373-fbca9b3f59e3" target="_blank" rel="noopener noreferrer">Schedule Your First Visit</a></div></header>
   <main>
     <div class="article-progress" aria-hidden="true"><span></span></div>
     <header class="article-hero"><div class="container article-hero-inner">
@@ -212,6 +212,7 @@
     setGuideLayout();
     wideGuide.addEventListener('change', setGuideLayout);
   </script>
-  <script>const menuButton=document.querySelector('.mobile-menu-button');const navigation=document.querySelector('.main-navigation');menuButton.addEventListener('click',()=>{const open=navigation.classList.toggle('is-open');menuButton.setAttribute('aria-expanded',open);menuButton.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu')});navigation.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navigation.classList.remove('is-open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Open navigation menu')}));const progress=document.querySelector('.article-progress span');window.addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-window.innerHeight;progress.style.width=(max?window.scrollY/max*100:0)+'%'},{passive:true});</script>
+  <script src="/navigation.js" defer></script>
+  <script>const progress=document.querySelector('.article-progress span');window.addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-window.innerHeight;progress.style.width=(max?window.scrollY/max*100:0)+'%'},{passive:true});</script>
 </body>
 </html>

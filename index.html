@@ -25,6 +25,10 @@
     .booking-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
     .booking-actions .button { text-align: center; }
     .hero .booking-actions { justify-content: flex-start; margin-top: 16px; }
+    .hero .referral-help { margin-top: 12px; max-width: 56ch; color: var(--navy-dark); }
+    .hero .referral-help summary { width: fit-content; cursor: pointer; font-weight: 700; }
+    .hero .referral-help p { margin: 6px 0 0; }
+    .hero .referral-help a { font-weight: 700; text-decoration: underline; white-space: nowrap; }
     .hero .visit-info { margin: 20px 0 0; color: var(--navy-dark); }
     .hero .booking-help { display: flex; flex-wrap: wrap; gap: 6px 24px; margin: 14px 0 0; }
     .hero .booking-help a, .hero .visit-info a { color: var(--navy-dark); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
@@ -100,14 +104,14 @@
         class="mobile-menu-button"
         type="button"
         aria-label="Open navigation menu"
-        aria-expanded="false"
+        aria-expanded="false" aria-controls="main-navigation"
       >
         <span></span>
         <span></span>
         <span></span>
       </button>
 
-      <nav class="main-navigation" aria-label="Main navigation">
+      <nav id="main-navigation" class="main-navigation" aria-label="Main navigation">
         <a href="/services.html">Services</a>
         <a href="#what-to-expect">What to Expect</a>
         <a href="/about.html">About Atlas</a>
@@ -157,6 +161,11 @@
             <span>Can’t find a time? <a href="tel:+17202488480">Call 720-248-8480</a></span>
             <a href="#services">Learn About Treatment</a>
           </p>
+
+          <details class="referral-help">
+            <summary>Already referred by your provider?</summary>
+            <p>We aim to call within one business day after we receive your referral. If you missed our call, haven’t heard from us by then, or aren’t sure we received it, call <a href="tel:+17202488480">720-248-8480</a>.</p>
+          </details>
 
           <div class="trust-list" aria-label="Practice highlights">
 
@@ -260,7 +269,6 @@
             <h4>Medicaid</h4>
             <ul role="list">
               <li class="payer-name">Colorado Access</li>
-              <li>Additional Medicaid plans coming soon</li>
             </ul>
           </div>
         </div>
@@ -426,28 +434,7 @@
   </div>
 </footer>
 
-<script>
-  const menuButton = document.querySelector(".mobile-menu-button");
-  const navigation = document.querySelector(".main-navigation");
-
-  menuButton.addEventListener("click", () => {
-    const menuIsOpen = navigation.classList.toggle("is-open");
-
-    menuButton.setAttribute("aria-expanded", menuIsOpen);
-    menuButton.setAttribute(
-      "aria-label",
-      menuIsOpen ? "Close navigation menu" : "Open navigation menu"
-    );
-  });
-
-  navigation.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => {
-      navigation.classList.remove("is-open");
-      menuButton.setAttribute("aria-expanded", "false");
-      menuButton.setAttribute("aria-label", "Open navigation menu");
-    });
-  });
-</script>
+<script src="/navigation.js" defer></script>
 
 </body>
 </html>
